@@ -6,5 +6,11 @@
 2. Completar el diseño y aplicación de algun patron.
 # Día 3: 02/11/2017
 1. Mejora del diseño a traves de la aplicación de patrones.
-2. Creación de los ficheros básicos del proyecto que va a ser desarrollado con Angular2(Typescript).
+2. Creación de los ficheros básicos del proyecto que va a ser desarrollado con Angular(Typescript).
 # Día 4: 09/11/2017
+1. Comenzamos a desarrollar los primeros componentes y las primeras idea del juego.
+# Día 5: 16/11/2017
+1. Creación del codigo de los edificios principales.
+# Día 6: 23/11/2017
+1. En clase hemos visto el patron factory que creemos que nos puede servir por ese motivo lo implementamos en el diseño creando una factoria de las tropas.
+# Día 7: 30/11/2017
