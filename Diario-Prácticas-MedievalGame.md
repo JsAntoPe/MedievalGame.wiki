@@ -14,3 +14,4 @@
 # Día 6: 23/11/2017
 1. En clase hemos visto el patron factory que creemos que nos puede servir por ese motivo lo implementamos en el diseño creando una factoria de las tropas.
 # Día 7: 30/11/2017
+1. En la clase pasada habiamos usado el patron factory para crear una factoria de las tropas creadas, pero hemos visto que es mucho mas sencillo si en vez de realizarlo asi, lo hacemos con el patron TypeObject, por ese mismo motivo hemos hecho un refactoring del diseño
