@@ -3,8 +3,10 @@ El patrón TypeObject se implementa mediante las clases Job y Troop. Queríamos 
 Con el patrón TypeObject, podemos crear nuevos tipos de tropas de forma dinámica con una sola clase. Se implementa, además, el patrón FactoryMethod para crear objetos Troop con Job (más en su página).
 
 Código:
+
 ./src/app/quarter/trooptypeobject.ts
 
 Referencias:
+
 http://gameprogrammingpatterns.com/type-object.html
 http://www.cs.ox.ac.uk/jeremy.gibbons/dpa/typeobject.pdf
