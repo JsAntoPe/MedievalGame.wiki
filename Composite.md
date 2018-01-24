@@ -2,5 +2,10 @@ El patrón Composite se implementa mediante las clases ArmyElement, ArmyComposit
 
 Este caso es perfecto para el patrón Composite, que permite tratar a grupos de objetos y objectos individuales de la misma forma.
 
+Código: 
+./src/app/quarter/trooptypeobject.ts
+./src/app/quarter/ArmyElement.ts
+./src/app/quarter/army.service.ts
+
 Referencias:
 https://sourcemaking.com/design_patterns/composite
