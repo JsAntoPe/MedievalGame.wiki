@@ -3,3 +3,7 @@ FactoryMethod se implementa junto a TypeObject en la clase Job. Usando FactoryMe
 Código:
 
 ./src/app/quarter/trooptypeobject.ts
+
+Referencias:
+https://sourcemaking.com/design_patterns/factory_method
+http://gameprogrammingpatterns.com/type-object.html
