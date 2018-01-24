@@ -9,4 +9,5 @@ Código:
 ./src/app/quarter/army.service.ts
 
 Referencias:
+
 https://sourcemaking.com/design_patterns/composite
