@@ -1,7 +1,7 @@
 Estos son los patrones de diseño empleados en este proyecto:
 
 Patrones de Creación:
-* [Factory Method](https://github.com/JsAntoPe/MedievalGame/wiki/FactoryMethod)
+* [FactoryMethod](https://github.com/JsAntoPe/MedievalGame/wiki/FactoryMethod)
 
 Patrones Estructurales:
 * [Composite](https://github.com/JsAntoPe/MedievalGame/wiki/Composite)
