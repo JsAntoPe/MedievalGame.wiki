@@ -8,4 +8,5 @@ Patrones Estructurales:
 
 Patrones de Comportamiento:
 * TypeObject
+* Command
 * Observer
