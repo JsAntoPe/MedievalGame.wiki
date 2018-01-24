@@ -5,5 +5,6 @@ Código:
 ./src/app/quarter/trooptypeobject.ts
 
 Referencias:
+
 https://sourcemaking.com/design_patterns/factory_method
 http://gameprogrammingpatterns.com/type-object.html
