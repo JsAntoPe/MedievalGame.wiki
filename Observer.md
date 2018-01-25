@@ -2,3 +2,4 @@ Una implementacion del patron observer usando la libreria de ReactiveX. Se usa e
 Hay otro timeobserver en el servicio timer, con otros intervalos para realizar avisos al servicio de emisión de eventos, igualmente este desprecia el valor emitido por el observer.
 
 [https://github.com/ReactiveX/rxjs](https://github.com/ReactiveX/rxjs)
+[https://www.learnrxjs.io/](https://www.learnrxjs.io/)
