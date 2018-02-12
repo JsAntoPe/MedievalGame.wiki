@@ -29,3 +29,5 @@
 2. Terminamos practicamente todo a falta de detallar algunas cosas mas, poner el codigo mejor organizado y cambiar un poco la visual del proyecto.
 
 # NOTA: Esto es un pequeño diario a modo resumén de lo que hemos ido realizando en las prácticas obviamente la mayor carga de trabajo está en casa, la explicación mas detallada de los patrones y de donde han sido aplicados y de que forma se encuentra en otras entradas de la Wiki.
+
+# [Patrones de Diseño](https://github.com/JsAntoPe/MedievalGame/wiki/Patrones-de-Diseño)
