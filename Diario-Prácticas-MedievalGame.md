@@ -18,3 +18,14 @@
 # Día 8: 14/12/2017
 1. Creación del routing, para que la pagina principal muestre el acceso a los distintos componentes.
 2. Aplicación del patron observer a la clase recursos, nos damos cuenta que los recursos van cambiando depende de si el usuario los gasta en algo de su ciudad o aumenta por comercio, etc. Por lo tanto aplicamos dicho patron para evitar usar bucles que esten comporbando continuamente si ha ocurrido algun cambio.
+# Día 9: 21/12/2017
+1. Continuamos con la fase de implementación de toda la logica.
+2. Implementación del patron Command a la clase Battle.
+# Día 10: 08/01/2017
+1. Modificamos los cambios ultimos que hemos realizado en el diagrama conceptual para dejarlo listo.
+2. Terminamos de implementar toda la lógica para poder implementar la persistencia correctamente.
+# Día 10: 15/01/2017
+1. Terminamos de implementar la persistencia.
+2. Terminamos practicamente todo a falta de detallar algunas cosas mas, poner el codigo mejor organizado y cambiar un poco la visual del proyecto.
+
+# NOTA: Esto es un pequeño diario a modo resumén de lo que hemos ido realizando en las prácticas obviamente la mayor carga de trabajo está en casa, la explicación mas detallada de los patrones y de donde han sido aplicados y de que forma se encuentra en otras entradas de la Wiki.
