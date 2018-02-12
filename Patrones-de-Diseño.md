@@ -9,4 +9,4 @@ Patrones Estructurales:
 Patrones de Comportamiento:
 * [TypeObject](https://github.com/JsAntoPe/MedievalGame/wiki/TypeObject)
 * [Command](https://github.com/JsAntoPe/MedievalGame/wiki/Command)
-* Observer
+* [Observer](https://github.com/JsAntoPe/MedievalGame/wiki/Observer)
