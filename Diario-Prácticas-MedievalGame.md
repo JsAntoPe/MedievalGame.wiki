@@ -1,5 +1,3 @@
-# NOTA: Esto es un pequeño diario a modo resumén de lo que hemos ido realizando en las prácticas obviamente la mayor carga de trabajo está en casa, la explicación mas detallada de los patrones y de donde han sido aplicados y de que forma se encuentra en otras entradas de la Wiki.
-
 # Día 1: 19/10/2017
 1. Planteamiento del proyecto a desarrollar.
 2. Especificación de algunos requisitos basicos de la aplicación. 
@@ -29,3 +27,5 @@
 # Día 10: 15/01/2017
 1. Terminamos de implementar la persistencia.
 2. Terminamos practicamente todo a falta de detallar algunas cosas mas, poner el codigo mejor organizado y cambiar un poco la visual del proyecto.
+
+# NOTA: Esto es un pequeño diario a modo resumén de lo que hemos ido realizando en las prácticas obviamente la mayor carga de trabajo está en casa, la explicación mas detallada de los patrones y de donde han sido aplicados y de que forma se encuentra en otras entradas de la Wiki.
