@@ -24,7 +24,7 @@
 # Día 10: 08/01/2017
 1. Modificamos los cambios ultimos que hemos realizado en el diagrama conceptual para dejarlo listo.
 2. Terminamos de implementar toda la lógica para poder implementar la persistencia correctamente.
-# Día 10: 15/01/2017
+# Día 11: 15/01/2017
 1. Terminamos de implementar la persistencia.
 2. Terminamos practicamente todo a falta de detallar algunas cosas mas, poner el codigo mejor organizado y cambiar un poco la visual del proyecto.
 
